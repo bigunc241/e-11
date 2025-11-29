@@ -1,0 +1,26 @@
+   "EyeRefract"
+{
+	"$Iris" 				"models\kyo\mwii\reyes\xmaterial_537427f1e08e4c1e_rgb"
+	"$AmbientOcclTexture" 	"models\kyo\mwii\reyes\mechanic_eye_ao"
+	"$Envmap" 				"models\kyo\mwii\reyes\eye-reflection-cubemap-"
+	"$CorneaTexture" 		"models\kyo\mwii\reyes\eyes_cornea"
+	"$LightWarpTexture" 	"models\kyo\mwii\reyes\eye_lightwarp"
+
+"$Color2"	"[0.7 0.7 .7]"
+"$AmbientOcclColor" 	"[0.4 0.3 0.27]"
+"$Dilation" 			"0.7"
+"$Glossiness" 			"0.24"
+"$ParallaxStrength" 	"0.25"
+"$CorneaBumpStrength" 	"0.25"
+"$HalfLambert" 			"1"
+"$NoDecal" 				"1"
+"$AmbientOcclusion" 	"0.5"
+
+"$EyeballRadius" 		"0.605"
+"$RaytraceSphere" 		"0"
+"$SphereTexkillCombo" 	"0"
+
+"$CloakPassEnabled"	"1" 	//< For SFM and TF2
+//"$CloakColorTint"	"[0.4 0.5 1]" // BLU
+//"$CloakColorTint"	"[1 0.5 0.4]" // RED
+}

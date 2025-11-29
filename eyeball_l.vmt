@@ -1,0 +1,26 @@
+"EyeRefract"
+{
+	"$Iris" 				"models\kyo\mw\coaltion\milsims\head_sc_m_brown_eyes"
+	"$AmbientOcclTexture" 	"models\kyo\mw\coaltion\milsims\mechanic_eye_ao"
+	"$Envmap" 				"Engine/eye-reflection-cubemap-"
+	"$CorneaTexture" 		"models\kyo\mw\coaltion\milsims\eyes_cornea"
+	"$LightWarpTexture" 	"models\kyo\mw\coaltion\milsims\eye_lightwarp"
+
+
+"$AmbientOcclColor" 	"[0.4 0.3 0.27]"
+"$Dilation" 			"0.7"
+"$Glossiness" 			"0.24"
+"$ParallaxStrength" 	"0.25"
+"$CorneaBumpStrength" 	"0.25"
+"$HalfLambert" 			"1"
+"$NoDecal" 				"1"
+"$AmbientOcclusion" 	"0.5"
+
+"$EyeballRadius" 		"0.605"
+"$RaytraceSphere" 		"0"
+"$SphereTexkillCombo" 	"0"
+
+"$CloakPassEnabled"	"1" 	//< For SFM and TF2
+//"$CloakColorTint"	"[0.4 0.5 1]" // BLU
+//"$CloakColorTint"	"[1 0.5 0.4]" // RED
+}
